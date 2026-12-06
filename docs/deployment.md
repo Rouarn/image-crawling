@@ -5,7 +5,7 @@
 ## 环境要求
 
 - Node.js 20+（与依赖版本匹配即可）
-- pnpm 10（`packageManager` 已锁定版本）
+- pnpm 10+（最低版本见 `engines.pnpm`，跟随全局版本）
 - Chrome / Chromium：无头抓取与人工验证窗口需要；留空 `CHROME_PATH` 时自动探测系统安装位置与 Puppeteer 缓存
 
 ## 构建
